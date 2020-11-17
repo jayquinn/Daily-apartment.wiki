@@ -1,6 +1,6 @@
-1.내 raw data와 rep data가 있음
+1. 내 raw data와 rep data가 있음
 
-2. raw data의 통계량(t인지 z인지는 모르겠음; 분자의 모평균은 hyper parameter)을 획득
+2. raw data의 통계량(t인지 z인지는 모르겠음; 분자의 모평균은 hyper parameter)을 획득; 0.01, 0.05, 0.001인지는 연구자의 선택
 
 3. 마찬가지로 rep data의 통계량도 획득
 
